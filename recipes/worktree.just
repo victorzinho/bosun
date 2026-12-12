@@ -14,7 +14,7 @@
 #   "AGENTS.md .claude .agents" by default.
 
 # Gitignored files and directories copied into a new worktree, space-separated.
-worktree_files := "AGENTS.md .claude .agents"
+worktree_files := "AGENTS.md .claude .agents local.just"
 
 # A worktree at ../<name> on a new branch from the default branch, then test it.
 [group('goals')]
